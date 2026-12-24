@@ -1,7 +1,7 @@
 """Typed synchronous forwarders for the complete openpyxl surface.
 
 GENERATED FILE -- do not edit.  Regenerate with ``uv run python tools/gen_proxies.py``.
-Source: types-openpyxl 3.1.5.20260827 stubs for openpyxl 3.1.5.
+Source: types-openpyxl 3.1.5.20261216 stubs for openpyxl 3.1.5.
 The signatures below are derived from the types-openpyxl stubs maintained in typeshed
 (https://github.com/python/typeshed, Apache-2.0); openpyxl itself is MIT-licensed and is
 used as a dependency, not vendored.  aioopenpyxl is not affiliated with either project.
@@ -63,7 +63,7 @@ if TYPE_CHECKING:
     from openpyxl.xml.functions import Element
     from re import Pattern
     from types import GeneratorType
-    from typing import ClassVar, Final, Literal, TypeAlias, type_check_only
+    from typing import ClassVar, Final, Literal, TypeAlias, TypeVar, type_check_only
     from typing_extensions import Never
     from zipfile import ZipFile
 
